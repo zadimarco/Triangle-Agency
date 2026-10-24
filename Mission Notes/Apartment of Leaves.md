@@ -53,4 +53,13 @@
 - Smells wet and like pennies
 
 ## Basement
-- Voices at top of the stairs
+- Voices at top of the stairs (about 3 people)
+	- Someone on the phone and 2 people in an argument
+	- Put on nametag of Melissa
+- Opened into Lavender Place
+
+## Lavender Place
+- 3 people at top of stairs
+	- Realtor on the phone
+	- Guy at desk who is upset
+	- Meek person
