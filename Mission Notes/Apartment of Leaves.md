@@ -68,4 +68,8 @@
 	- Made him hate Ulysses book
 	- Steven Greib was trapped and hung himself
 		- Few months ago
-		- 
+- Followed sound of construction through another hallway to Lewis Towers
+
+## Lewis Towers
+- Building where the founder lives.
+- 
