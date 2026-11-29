@@ -21,4 +21,3 @@ you become unmoored from gravity. For at least an hour your body acts as if it i
 - [ ] 1
 - [ ] 2
 - [ ] S18
-
