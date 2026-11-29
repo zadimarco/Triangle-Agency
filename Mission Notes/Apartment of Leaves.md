@@ -61,5 +61,7 @@
 ## Lavender Place
 - 3 people at top of stairs
 	- Realtor on the phone
-	- Guy at desk who is upset
-	- Meek person
+		- Old man realtor
+	- Guy at desk being yelled at
+	- Angry old man
+- 
