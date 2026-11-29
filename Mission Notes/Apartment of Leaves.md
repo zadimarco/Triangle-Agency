@@ -64,4 +64,8 @@
 		- Old man realtor
 	- Guy at desk being yelled at
 	- Angry old man
-- 
+- Closet Door appeared in an old man's apartment
+	- Made him hate Ulysses book
+	- Steven Greib was trapped and hung himself
+		- Few months ago
+		- 
