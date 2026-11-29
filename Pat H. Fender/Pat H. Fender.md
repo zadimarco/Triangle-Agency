@@ -21,7 +21,7 @@ professionalism_max: 0
 professionalism: 0
 subtlety_max: 3
 subtlety: 3
-chaos: 13
+chaos: 18
 ---
 ## Overall Totals
 
