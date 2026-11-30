@@ -12,7 +12,7 @@ dynamism: 0
 empathy_max: 0
 empathy: 0
 initiative_max: 3
-initiative: 1
+initiative: 0
 persistence_max: 3
 persistence: 3
 presence_max: 0
