@@ -9,14 +9,14 @@ you may trap an additional target or make the maze last for additional rolls pas
 you speed them immediately along to their destination—they reach their target, or catch you, immediately.
 
 ## Q: I spend time with people...
-- [x] Practiced
+- [ ] Practiced
 
 ### A1: I want to understand.
 - [ ] 1
 - [ ] 2
 - [ ] A5
 ### A2: Who are already like me.
-- [ ] 1
+- [x] 1
 - [ ] 2
 - [ ] M9
 

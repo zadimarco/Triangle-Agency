@@ -1,3 +1,3 @@
 # Description:
 Former field agent that escaped to the Urgents. Displacement anomaly. 
-# Connection Level: 6
+# Connection Level: 7

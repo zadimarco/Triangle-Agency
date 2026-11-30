@@ -9,14 +9,14 @@ your shortcut leads somewhere very inconvenient instead of the desired location,
 
 
 ## Q: The world is...
-- [x] Practiced
+- [ ] Practiced
 
 ### A1: As I see it.
 - [ ] 1
 - [ ] 2
 - [ ] F9
 ### A2: As I make it.
-- [ ] 1
+- [x] 1
 - [ ] 2
 - [ ] S16
 
