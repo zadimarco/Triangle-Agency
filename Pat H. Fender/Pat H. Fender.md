@@ -2,7 +2,7 @@
 commendations_total: 12
 commendations_mission: 0
 demerits_total: 12
-demerits_mission: 0
+demerits_mission: 1
 attentiveness_max: 0
 attentiveness: 0
 duplicity_max: 0
