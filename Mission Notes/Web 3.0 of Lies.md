@@ -1,21 +1,24 @@
 ## Peach Emoji
 Jack
 - Influencer
+- Edbert hates her
 ## Covalence Vault
 Jack
 - Douchebag
 - Really expensive suit. Uppity.
 - Running Palantir competitor
+- Knows everything about Edbert
 
 ## Nathaniel Gunwhale
 Reed
 - Older guy
-- Works on video games
+- Works on video games & arms dealer
 - Kind
 ## Gilchrest Taylor
 Reed
 - Beautiful youth
 - Wants to talk to Vivian
+- Crypto bro
 
 ## Underscore
 Zach
@@ -26,6 +29,7 @@ Zach
 Dylan
 - Old money
 - Lady geist
+- Always shows up to these things
 
 # Notes
 ## Morning Meeting
@@ -38,4 +42,20 @@ Dylan
 - [ ] +6 refuse to pay what you owe
 - [ ] -1 Reference the past
 - [ ] -1 Each monologue interrupted
-## 
+## The Manor
+- Pinifred - Assistant
+- Invited everyone here because they think they wanna kill him.
+
+## Joachim
+- Trapped in a maze for 3 rolls
+- [ ] 1
+- [ ] 2
+- [ ] Escaped
+
+## Emile - Detective
+- Solved the yacht club murder
+	- French diplomat & ambassadors. Complicated case. 
+	- Killer was lover of the French diplomat
+- Solved the Jiles Finchley murder (CEO)
+	- Rival startup. Another really complicated murder case
+- 

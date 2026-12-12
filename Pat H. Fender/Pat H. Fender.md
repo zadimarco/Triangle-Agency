@@ -1,6 +1,6 @@
 ---
 commendations_total: 12
-commendations_mission: 0
+commendations_mission: 1
 demerits_total: 12
 demerits_mission: 1
 attentiveness_max: 0
@@ -21,7 +21,7 @@ professionalism_max: 0
 professionalism: 0
 subtlety_max: 3
 subtlety: 3
-chaos: 5
+chaos: 10
 ---
 ## Overall Totals
 

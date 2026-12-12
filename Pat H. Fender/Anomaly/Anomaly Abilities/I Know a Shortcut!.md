@@ -9,7 +9,7 @@ your shortcut leads somewhere very inconvenient instead of the desired location,
 
 
 ## Q: The world is...
-- [ ] Practiced
+- [x] Practiced
 
 ### A1: As I see it.
 - [ ] 1
