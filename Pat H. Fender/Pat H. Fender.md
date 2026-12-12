@@ -12,7 +12,7 @@ dynamism: 0
 empathy_max: 0
 empathy: 0
 initiative_max: 3
-initiative: 0
+initiative: 3
 persistence_max: 3
 persistence: 3
 presence_max: 0
@@ -20,7 +20,7 @@ presence: 0
 professionalism_max: 0
 professionalism: 0
 subtlety_max: 3
-subtlety: 0
+subtlety: 3
 chaos: 0
 ---
 ## Overall Totals
