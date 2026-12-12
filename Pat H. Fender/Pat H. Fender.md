@@ -21,7 +21,7 @@ professionalism_max: 0
 professionalism: 0
 subtlety_max: 3
 subtlety: 3
-chaos: 0
+chaos: 5
 ---
 ## Overall Totals
 
@@ -133,7 +133,7 @@ Commendations: `VIEW[{commendations_mission}]`
 Demerits: `VIEW[{demerits_mission}]`
 `BUTTON[lose-demerit,gain-demerit]`
 Chaos Generated: `VIEW[{chaos}]`
-`BUTTON[add-chaos,remove-chaos]`
+`BUTTON[remove-chaos,add-chaos]`
 
 `BUTTON[end-mission]`
 ### Competencies
