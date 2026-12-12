@@ -5,10 +5,12 @@ Jack
 Jack
 - Douchebag
 - Really expensive suit. Uppity.
+- Running Palantir competitor
 
 ## Nathaniel Gunwhale
 Reed
 - Older guy
+- Works on video games
 - Kind
 ## Gilchrest Taylor
 Reed
