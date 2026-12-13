@@ -6,4 +6,4 @@ An escape room operator that operates a puzzle club. Felt bad for Pat after seei
 - Puzzle club had a busy day. They have puzzles from "Maze-y Day", a club created by Pat.
 ## Connection Bonus
 - [ ] Active
-#### Connection Level: 7
+#### Connection Level: 9

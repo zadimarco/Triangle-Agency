@@ -9,7 +9,7 @@ your shortcut leads somewhere very inconvenient instead of the desired location,
 
 
 ## Q: The world is...
-- [x] Practiced
+- [ ] Practiced
 
 ### A1: As I see it.
 - [ ] 1
@@ -17,6 +17,6 @@ your shortcut leads somewhere very inconvenient instead of the desired location,
 - [ ] F9
 ### A2: As I make it.
 - [x] 1
-- [ ] 2
+- [x] 2
 - [ ] S16
 

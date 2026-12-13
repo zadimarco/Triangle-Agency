@@ -1,8 +1,8 @@
 ---
-commendations_total: 12
-commendations_mission: 9
-demerits_total: 12
-demerits_mission: 4
+commendations_total: 27
+commendations_mission: 0
+demerits_total: 26
+demerits_mission: 0
 attentiveness_max: 0
 attentiveness: 0
 duplicity_max: 0
@@ -21,7 +21,7 @@ professionalism_max: 0
 professionalism: 0
 subtlety_max: 3
 subtlety: 3
-chaos: 20
+chaos: 0
 ---
 ## Overall Totals
 
