@@ -48,8 +48,8 @@ Dylan
 
 ## Joachim
 - Trapped in a maze for 3 rolls
-- [ ] 1
-- [ ] 2
+- [x] 1
+- [x] 2
 - [ ] Escaped
 
 ## Emile - Detective
@@ -58,4 +58,7 @@ Dylan
 	- Killer was lover of the French diplomat
 - Solved the Jiles Finchley murder (CEO)
 	- Rival startup. Another really complicated murder case
-- 
+
+## Mystery
+- "Safe" written in Vivian's lipstick
+- Vivian then died
