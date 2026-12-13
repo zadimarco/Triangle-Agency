@@ -1,6 +1,6 @@
 ---
 commendations_total: 12
-commendations_mission: 8
+commendations_mission: 14
 demerits_total: 12
 demerits_mission: 3
 attentiveness_max: 0

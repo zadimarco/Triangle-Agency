@@ -39,7 +39,7 @@ Dylan
 ## Optional Objectives
 - [ ] +3 Inheriting the Edbert fortune 
 - [x] +1 (max 3 per player) saying a detective catchphrase
-- [ ] +6 refuse to pay what you owe
+- [x] +6 refuse to pay what you owe
 - [ ] -1 Reference the past
 - [ ] -1 Each monologue interrupted
 ## The Manor
