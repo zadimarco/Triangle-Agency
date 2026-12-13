@@ -1,8 +1,8 @@
 ---
 commendations_total: 12
-commendations_mission: 14
+commendations_mission: 9
 demerits_total: 12
-demerits_mission: 3
+demerits_mission: 4
 attentiveness_max: 0
 attentiveness: 0
 duplicity_max: 0
@@ -12,7 +12,7 @@ dynamism: 0
 empathy_max: 0
 empathy: 0
 initiative_max: 3
-initiative: 3
+initiative: 1
 persistence_max: 3
 persistence: 3
 presence_max: 0
@@ -21,7 +21,7 @@ professionalism_max: 0
 professionalism: 0
 subtlety_max: 3
 subtlety: 3
-chaos: 14
+chaos: 20
 ---
 ## Overall Totals
 

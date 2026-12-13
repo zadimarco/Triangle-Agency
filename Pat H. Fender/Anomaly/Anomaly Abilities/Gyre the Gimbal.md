@@ -11,7 +11,7 @@ you change the orientation of gravity up to 90 degrees in a direction of your ch
 you become unmoored from gravity. For at least an hour your body acts as if it is in a zero gravity environment. Anyone who sees this will become a Loose End.
 
 ## Q: When in crisis, I...
-- [ ] Practiced
+- [x] Practiced
 
 ### A1: Fly
 - [x] 1

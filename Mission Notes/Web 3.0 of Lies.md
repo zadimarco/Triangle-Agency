@@ -50,7 +50,7 @@ Dylan
 - Trapped in a maze for 3 rolls
 - [x] 1
 - [x] 2
-- [ ] Escaped
+- [x] Escaped
 
 ## Emile - Detective
 - Solved the yacht club murder
@@ -66,4 +66,6 @@ Dylan
 - A single frame after the murder shows every guest starting at the camera mouthing something impossible to understand
 - Covalence had his head smashed in after
 - Nathan had his back broken over a chair
+- Underscore had his head explode in his helmet
+- Emile had everyone pull out knives and start attacking us
 - 
