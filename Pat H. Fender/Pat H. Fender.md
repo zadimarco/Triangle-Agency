@@ -1,8 +1,8 @@
 ---
 commendations_total: 12
-commendations_mission: 7
+commendations_mission: 8
 demerits_total: 12
-demerits_mission: 1
+demerits_mission: 3
 attentiveness_max: 0
 attentiveness: 0
 duplicity_max: 0
@@ -528,7 +528,7 @@ actions:
 ### Sanctioned Behaviors
 Receive 1 Commendation each time you:
 - [x] Confidently fail.
-- [ ] Embarrass yourself for others' benefit.
+- [x] Embarrass yourself for others' benefit.
 - [x] Bring something screeching to a halt.
 ## Prime Directive
 Each time you deny a request, receive 1 Demerit.
