@@ -64,3 +64,6 @@ Dylan
 - Vivian then died
 - Security footage shows everyone holding giant knives
 - A single frame after the murder shows every guest starting at the camera mouthing something impossible to understand
+- Covalence had his head smashed in after
+- Nathan had his back broken over a chair
+- 
