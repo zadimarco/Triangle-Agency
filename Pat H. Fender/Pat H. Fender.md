@@ -1,6 +1,6 @@
 ---
 commendations_total: 12
-commendations_mission: 4
+commendations_mission: 7
 demerits_total: 12
 demerits_mission: 1
 attentiveness_max: 0
@@ -527,7 +527,7 @@ actions:
 
 ### Sanctioned Behaviors
 Receive 1 Commendation each time you:
-- [ ] Confidently fail.
+- [x] Confidently fail.
 - [ ] Embarrass yourself for others' benefit.
 - [x] Bring something screeching to a halt.
 ## Prime Directive

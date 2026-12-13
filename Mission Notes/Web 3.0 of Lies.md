@@ -38,7 +38,7 @@ Dylan
 
 ## Optional Objectives
 - [ ] +3 Inheriting the Edbert fortune 
-- [ ] +1 (max 3 per player) saying a detective catchphrase
+- [x] +1 (max 3 per player) saying a detective catchphrase
 - [ ] +6 refuse to pay what you owe
 - [ ] -1 Reference the past
 - [ ] -1 Each monologue interrupted
@@ -62,3 +62,5 @@ Dylan
 ## Mystery
 - "Safe" written in Vivian's lipstick
 - Vivian then died
+- Security footage shows everyone holding giant knives
+- A single frame after the murder shows every guest starting at the camera mouthing something impossible to understand
